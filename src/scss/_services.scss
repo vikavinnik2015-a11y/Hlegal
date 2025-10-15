@@ -1,0 +1,98 @@
+@use 'vars' as v;
+.services {
+  padding: 30px;
+  
+
+    @media screen and (min-width: v.$breakpoint-md) {
+    padding: 30px 60px;
+  }
+
+  &__container {
+    @media screen and (min-width: v.$breakpoint-lg) {
+      display: flex;
+    }
+  }
+
+
+  &__title {
+    text-decoration: none;
+    color: v.$regular-color;
+    font-weight: 700;
+    font-weight: 14px;
+    text-transform: uppercase;
+  }
+
+  &__subtitle {
+    margin-top: 5px;
+    @include v.title;
+    @include v.text-gradient;
+  }
+
+  &__cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 0;
+	color: v.$white-color;
+
+  @media screen and (min-width: v.$breakpoint-md) {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+
+    }
+  }
+
+ &__card {
+  flex: 1 1 100%;
+
+  @media screen and (min-width: v.$breakpoint-md) {
+      flex: 1 1 calc( 50% - 30px);
+      height: 100%;
+      }
+
+      @media screen and (min-width: v.$breakpoint-lg) {
+      flex: 1 1 calc( 33.33% - 30px);
+      }
+    }
+
+  &__icon {
+	padding: 30px 0;
+	width: 92px;
+	height: 92px;
+	background-color:v.$white-color;
+	border-radius:v.$rounded-lg;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 15px;
+
+  @media screen and (min-width: v.$breakpoint-md) {
+    margin-bottom: 30px;
+  }
+}
+
+
+  &__icon img {
+	width: 64px;
+	height: 64px;
+  }
+
+  &__titles {
+  display: inline;
+	text-align: justify;
+	font-weight: 700;
+	font-size: 22px;
+	color: v.$regular-color;
+  margin-bottom: 15px;
+  }
+  
+  &__desc {
+  line-height: 26px;
+  margin-top: 15px;
+	
+  }
+}
+	

@@ -1,0 +1,100 @@
+@use 'vars' as v;
+.partners {
+    padding: 30px 0;
+
+    @media screen and (min-width: v.$breakpoint-md) {
+    padding: 30px 60px;
+  }
+
+  &__container {
+    @media screen and (min-width: v.$breakpoint-lg) {
+      display: flex;
+    }
+  }
+
+ &__title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: v.$main-color
+
+}
+ &__cards {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    max-height: 720px;
+    overflow-y: auto;
+    scrollbar-width:none ;
+
+    @media screen and (min-width: v.$breakpoint-md){
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    
+      }
+    }
+
+    &__cards img {
+    display:block ;
+    max-width: 100%;
+    height: auto;
+}
+
+ &__logo {
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1;
+   
+
+    @media screen and (min-width: v.$breakpoint-md){
+        flex: 1 1 calc( 33.33% - 30px);
+      }
+
+      @media screen and (min-width: v.$breakpoint-lg) {
+      flex: 1 1 calc( 25% - 30px);
+      }
+}
+
+
+&__logo--hillel {
+    background: #1C4280;
+}
+&__logo--wannabiz {
+    background: #143646;
+}
+&__logo--tapgerine{
+  background: #F48B30;
+
+}
+&__logo--3dlook {
+    background: #9E4DC3;
+}
+&__logo--arangear {
+    background-color: #FD9339;
+}
+&__logo--adtellige {
+    background-color: #E2E2E4;
+}
+&__logo--clickky {
+    background-color: #C71C36;
+}
+&__logo--ecoleasing{
+    background-color: #DCF3F9;
+}
+&__logo--infratek {
+    background-color: #EAEAEA;
+}
+&__logo--ситипарк {
+    background-color: #282240;
+}
+&__logo--art-print {
+    background-color: #1D4568;
+}
+&__logo--ultimadecard {
+    background-color: #000000;
+}
+}

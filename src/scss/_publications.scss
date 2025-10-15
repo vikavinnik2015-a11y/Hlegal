@@ -1,0 +1,115 @@
+@use 'vars' as v;
+
+.publications {
+    padding: 30px 0 0;
+    background: v.$bg-color;
+
+
+    @media screen and (min-width: v.$breakpoint-md) {
+    padding: 30px 60px;
+  }
+
+  
+   &__inner {
+    padding: 30px;
+  }
+
+  &__inner-bread {
+    text-decoration: none;
+    color: v.$regular-color;
+    font-weight: 700;
+    font-weight: 14px;
+    text-transform: uppercase;
+  }
+
+  &__inner-title {
+    margin-top: 5px;
+    @include v.title;
+    @include v.text-gradient;
+
+    @media screen and (min-width: v.$breakpoint-md){
+        font-size: 38px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 30px;
+
+    @media screen and (min-width: v.$breakpoint-md) {
+     flex-direction: row;
+     flex-wrap: wrap;
+     
+    }
+  }
+
+  &__item {
+    flex: 1 1 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    background: v.$white-color;
+    border-radius: v.$rounded-md;
+    overflow: hidden;
+
+    @media screen and (min-width: v.$breakpoint-md){
+        flex: 1 1 calc(50% - 20px);
+    }
+    &__item:nth-child(3) {
+        flex: 1 1 100%;
+    }
+    @media screen and (min-width: v.$breakpoint-lg){
+        flex: 1 1 calc(33.33% - 20px)
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  &__desck {
+    margin: 30px;
+  }
+
+  &__link {
+    display: block;
+    color: v.$regular-color;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+    margin-top: 30px;
+  }
+   &__link:hover {
+    text-decoration: underline;
+   }
+
+   &__date {
+    color: v.$text-color;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 15px 0 15px
+   }
+
+   &__divider {
+    border: none;
+    border-top: 4px solid #E6E6F0;;
+   }
+
+   &__text {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    
+
+    @media screen and (min-width: v.$breakpoint-md) {
+      padding-top: 34px;
+   }
+  }
+}
